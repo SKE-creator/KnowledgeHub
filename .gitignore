@@ -1,0 +1,10 @@
+# Obsidian workspace and cache
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/backlink-cache/
+.obsidian/plugins/*/data.json
+
+# System artifacts
+Thumbs.db
+Desktop.ini
